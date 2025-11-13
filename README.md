@@ -8,9 +8,8 @@
 ### Задача 1
 
 ```js
-Array.from(
-  document.querySelectorAll('.vertical.menu.tree_categories a[data-id]'))
-    .map(el => el.innerText)
+Array.from(document.querySelectorAll('.vertical.menu.tree_categories a[data-id]'))
+  .map(el => el.innerText)
 ```
 
 ### Задача 2
