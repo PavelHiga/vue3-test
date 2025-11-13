@@ -1,38 +1,25 @@
-# .
+## Быстрый старт
 
-This template should help get you started developing with Vue 3 in Vite.
+1. Установите зависимости: `npm install`
+2. Запустите локальный сервер: `npm run dev`
+3. Соберите продакшен-версию (при необходимости): `npm run build`
 
-## Recommended IDE Setup
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+### Задача 1
 
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-yarn
+```js
+Array.from(
+  document.querySelectorAll('.vertical.menu.tree_categories a[data-id]'))
+    .map(el => el.innerText)
 ```
 
-### Compile and Hot-Reload for Development
+### Задача 2
 
-```sh
-yarn dev
-```
+```js
+Array.from(document.querySelectorAll('li.tab-pane-product-parameter-item'))
+  .map(el => {
+    const lines = el.innerText.split('\n');
+    return { [lines[0]]: lines[1] };
+  });
 
-### Compile and Minify for Production
-
-```sh
-yarn build
 ```
